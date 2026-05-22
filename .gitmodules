@@ -1,3 +1,3 @@
-﻿[submodule "deps/simkit"]
+[submodule "simkit"]
 	path = deps/simkit
 	url = https://github.com/otmanon/simkit.git
